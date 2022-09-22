@@ -23,11 +23,11 @@
 | 김태웅 | Full-stack | [김태웅](https://github.com/peacemaker474) |
 | 박나연 | Full-stack | [박나연](https://github.com/nayeon-hub) |
 ## Stack
-### **Front**
-`**React` `Redux` `React-Router` `Axios` `Styled-Components` `React-Query`**
-### **Back**
-`**Node.js` `Express` `MongoDB` `Mongoose` `JWT`**
+### **Front-end**
+`React` `Redux` `React-Router` `Axios` `Styled-Components` `React-Query`
+### **Back-end**
+`Node.js` `Express` `MongoDB` `Mongoose` `JWT`
 ### **Deploy**
-`**EC2**` `**Route53` `CloudFront` `S3` `PM2`**
+`EC2` `Route53` `CloudFront` `S3` `PM2`
 
 
