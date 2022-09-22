@@ -39,5 +39,5 @@
 ### **Deploy**
 <img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=EC2&logoColor=white">
 <img src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=S3&logoColor=white">
-<img src="https://img.shields.io/badge/PM2-#B037A?style=for-the-badge&logo=PM2&logoColor=white">
+<img src="https://img.shields.io/badge/PM2-B037A?style=for-the-badge&logo=PM2&logoColor=white">
 
