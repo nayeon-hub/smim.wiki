@@ -37,7 +37,7 @@
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=MongoDB&logoColor=white">
 
 ### **Deploy**
-<img src="https://img.shields.io/badge/Amazon-EC2-FF9900?style=for-the-badge&logo=EC2&logoColor=white">
-<img src="https://img.shields.io/badge/Amazon-S3-569A31?style=for-the-badge&logo=S3&logoColor=white">
-<img src="https://img.shields.io/badge/Amazon-PM2-B037A?style=for-the-badge&logo=PM2&logoColor=white">
+<img src="https://img.shields.io/badge/Amazon EC2-FF9900?style=for-the-badge&logo=Amazon EC2&logoColor=white">
+<img src="https://img.shields.io/badge/Amazon S3-569A31?style=for-the-badge&logo=Amazon EC2&logoColor=white">
+<img src="https://img.shields.io/badge/Amazon PM2-B037A?style=for-the-badge&logo=Amazon EC2&logoColor=white">
 
