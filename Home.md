@@ -15,3 +15,11 @@
 서로 세대가 다르기에 생각도 다르고, 경험도 다르지만 스며들다를 통해 서로의 생각을 물어보고  
 들어보면서 서로를 이해해보세요.  여러 고민들을 공유하다 보면 어느새 다른 세대를 이해하고 서로가  
 서로의 세대에게 스며들어 어우러지게 될 것 입니다.
+
+## Team
+| Name | Position | Github |
+|---|:---:|---:|
+| `김태웅` | Full-stack | `[김태웅](https://github.com/peacemaker474)` |
+| `박나연` | Full-stack | `[박나연](https://github.com/nayeon-hub)` |
+
+
