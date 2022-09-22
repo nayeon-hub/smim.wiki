@@ -12,6 +12,23 @@
 </details>
 
 <details>
-<summary> MyPage <summary>
-   <img src="https://user-images.githubusercontent.com/81507322/191685270-7467c037-1915-4a4a-bf55-44e5d863fb78.PNG" />
+<summary> MyPage </summary>
+  <img src="https://user-images.githubusercontent.com/81507322/191685270-7467c037-1915-4a4a-bf55-44e5d863fb78.PNG" />
+</details>
+
+<details>
+<summary> PostPage </summary>
+  <img src="https://user-images.githubusercontent.com/81507322/191685985-c8526da9-a1de-4dd6-b4ae-f83e615ef88b.PNG" />
+  <img src="https://user-images.githubusercontent.com/81507322/191686383-a2889719-7e56-4e37-a782-628fb11bb7a8.PNG" />
+</details>
+
+<details>
+<summary> Post Create/Update </summary>
+  <img src="https://user-images.githubusercontent.com/81507322/191686384-3ccc7ab0-be5a-4b6d-9163-0254e7de91bc.PNG" />
+  <img src="https://user-images.githubusercontent.com/81507322/191686711-acc538e3-fd1c-4e83-bc3a-1ace833ea90b.PNG" />
+</details>
+
+<details>
+<summary> Intro </summary>
+  <img src="https://user-images.githubusercontent.com/81507322/191686967-27e86622-5232-40e4-8445-186a0956ead7.PNG" />
 </details>
