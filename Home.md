@@ -1,1 +1,2 @@
-Welcome to the smim wiki!
+#Smim
+## LOGO : 스며들다
