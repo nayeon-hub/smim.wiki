@@ -19,7 +19,7 @@
 ## Team
 | Name | Position | Github |
 |---|:---:|---:|
-| `김태웅` | Full-stack | `[김태웅](https://github.com/peacemaker474)` |
-| `박나연` | Full-stack | `[박나연](https://github.com/nayeon-hub)` |
+| 김태웅 | Full-stack | [김태웅](https://github.com/peacemaker474) |
+| 박나연 | Full-stack | [박나연](https://github.com/nayeon-hub) |
 
 
