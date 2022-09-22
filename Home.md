@@ -16,6 +16,16 @@
 들어보면서 서로를 이해해보세요.  여러 고민들을 공유하다 보면 어느새 다른 세대를 이해하고 서로가  
 서로의 세대에게 스며들어 어우러지게 될 것 입니다.
 ## Deploy URL
+### **Front**
+
+`**React` `Redux` `React-Router` `Axios` `Styled-Components` `React-Query`**
+### **Back**
+
+`**Node.js` `Express` `MongoDB` `Mongoose` `JWT`**
+### **Deploy**
+
+`**EC2**` `**Route53` `CloudFront` `S3` `PM2`**
+
 [https://smim.kro.kr/](https://smim.kro.kr/)
 ## Team
 | Name | Position | Github |
