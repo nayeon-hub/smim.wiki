@@ -1,7 +1,7 @@
 # Smim
 ## LOGO : 스며들다
-## 스며들다 커뮤니티
 ![](https://user-images.githubusercontent.com/65156388/191724846-e79ef17e-b3fb-40f6-847a-a54ac5a315ca.PNG)
+## 스며들다 커뮤니티
 ### 스며들다 = 세대와 소통을 할 수 있는 공간  
 
 *세대 차이로 인해 소통이 잘 안된다고 느껴질 때가 있나요?  
