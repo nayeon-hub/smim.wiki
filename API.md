@@ -5,6 +5,57 @@
   Authorization: `Bearer ${accessToken}`
 }
 ```
+
+## 토큰관련 에러 및 토큰 재발급
+<details>
+<summary><strong> GET </strong> 토큰 재발급 </summary>
+
+```javascript
+  /token
+```
+
+`Response` 201: OK
+```javascript
+{
+  success: true,
+  accessToken: "accessToken",
+}
+```
+
+`Response` 403: Error
+```javascript
+{
+  success: false,
+  message: "유효하지 않은 토큰입니다."
+}
+```
+
+### AccessToken 및 RefreshToken 유효성 검사
+`Response` 400: Error
+```javascript
+{
+  success: false,
+  message: "존재하지 않거나 탈퇴한 사용자입니다.",
+}
+```
+
+`Response` 401: Error
+```javascript
+{
+  success: false,
+  message: "토큰이 존재하지 않습니다. 다시 로그인해주세요."
+}
+```
+
+`Response` 403: Error
+```javascript
+{
+  success: false,
+  message: "토큰이 만료되었거나 유효하지 않은 토큰입니다."
+}
+```
+</details>
+
 ## 로그인/로그아웃/회원가입
 
 <details>
