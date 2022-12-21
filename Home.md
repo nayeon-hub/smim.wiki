@@ -30,7 +30,7 @@
 <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=Axios&logoColor=white">
 <img src="https://img.shields.io/badge/StyledComponents-DB7093?style=for-the-badge&logo=styledComponents&logoColor=white">
 <img src="https://img.shields.io/badge/ReactQuery-FF4154?style=for-the-badge&logo=ReactQuery&logoColor=white">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badg&logo=TypeScript&logoColor=FFF">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=TypeScript&logoColor=FFF">
 
 
 ### **Back-end**
