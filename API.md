@@ -93,6 +93,10 @@
   success: false,
   message: "비밀번호가 일치하지 않습니다."
 }
+{
+  success: false,
+  message: "이미 탈퇴한 회원입니다."
+}
 ```
 </details>
 <details>
@@ -135,6 +139,36 @@
 {
   success: true,
   message: "회원가입에 성공했습니다."
+}
+```
+</details>
+<details>
+<summary><strong>DELETE</strong> 회원탈퇴 버튼 클릭 </summary>
+
+```javascript
+  /my/user-delete
+```
+
+`description`: 회원탈퇴 성공시 “/” 으로 Redirect 합니다.
+
+`Request` Body
+```javascript
+{
+  userId: 'email1234',
+}
+```
+`Response` 200: OK
+```javascript
+{
+  success: true,
+  message: "회원 탈퇴가 완료되었으며, 7일 뒤 삭제될 예정입니다."
+}
+```
+`Response` 400: Error
+```javascript
+{
+  success: false,
+  message: "이미 탈퇴를 요청한 아이디입니다."
 }
 ```
 </details>
